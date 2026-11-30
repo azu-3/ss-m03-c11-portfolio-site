@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>[insert name] Portfolio</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#"
+                >Projects</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="text-center py-5">
+      <h1>Mu'adz</h1>
+      <p>Full Stack Developer</p>
+    </header>
+
+    <section id="projects" class="container mt-5">
+      <h2 class="text-center mb-5">Projects</h2>
+      <div class="row">
+        <!-- Repeat for each project -->
+        <div class="col-md-4">
+          <div class="card">
+            <img src="project-1.png" class="card-img-top" alt="Project Image" />
+            <div class="card-body">
+              <h5 class="card-title">Project Title</h5>
+              <p class="card-text">Project Description</p>
+              <a href="project-link.html" class="btn btn-primary"
+                >View Project</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="project-2.png" class="card-img-top" alt="Project Image" />
+            <div class="card-body">
+              <h5 class="card-title">Project Title</h5>
+              <p class="card-text">Project Description</p>
+              <a href="project-link.html" class="btn btn-primary"
+                >View Project</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="project-3.png" class="card-img-top" alt="Project Image" />
+            <div class="card-body">
+              <h5 class="card-title">Project Title</h5>
+              <p class="card-text">Project Description</p>
+              <a href="project-link.html" class="btn btn-primary"
+                >View Project</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container mt-5">
+      <h2 class="text-center mb-5">Contact</h2>
+      <form class="mb-3">
+        <div class="mb-3">
+          <label for="name" class="form-label">Name</label>
+          <input type="text" class="form-control" id="name" />
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="text" class="form-control" id="email" />
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Message</label>
+          <input type="text" class="form-control" id="message" />
+        </div>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3" data-bs-theme="dark">
+      <p>&copy; 2026 Mu'adz. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
